@@ -1,0 +1,20 @@
+#Virtual Env.
+.venv/
+
+#python cache
+__pycache__/
+*.pyc
+
+#databases
+*.db
+
+#test cache
+.pytest_cache/
+
+#secrets
+.env
+
+
+
+
+
